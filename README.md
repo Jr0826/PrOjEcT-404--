@@ -6,3 +6,5 @@ andrew is chutiya
 deon is chutiya
 joston is chutiya
 we are gonna start doing things after we get our mentors
+till them explore 
+bye!!!!
