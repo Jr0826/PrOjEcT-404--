@@ -5,4 +5,4 @@ hello
 andrew is chutiya
 deon is chutiya
 joston is chutiya
-we are 
+we are gonna start doing things after we get our mentors
