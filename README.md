@@ -5,4 +5,4 @@ hello
 andrew is chutiya
 deon is chutiya
 joston is chutiya
-we 
+we are 
