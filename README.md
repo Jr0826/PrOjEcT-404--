@@ -8,3 +8,4 @@ joston is chutiya
 we are gonna start doing things after we get our mentors
 till them explore 
 bye!!!!
+Now we have our mentor and it is royal 
